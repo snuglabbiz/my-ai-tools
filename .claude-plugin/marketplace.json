@@ -1,0 +1,21 @@
+{
+  "name": "rocky-personal",
+  "description": "Rocky's personal Claude Code plugins",
+  "owner": {
+    "name": "rocky"
+  },
+  "plugins": [
+    {
+      "name": "my-ai-tools",
+      "description": "Personal AI tools — show-me-the-harness capability inventory and more",
+      "source": ".",
+      "category": "utilities",
+      "tags": [
+        "inventory",
+        "harness",
+        "tools",
+        "capabilities"
+      ]
+    }
+  ]
+}

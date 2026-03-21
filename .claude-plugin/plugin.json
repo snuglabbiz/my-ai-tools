@@ -1,0 +1,16 @@
+{
+  "name": "my-ai-tools",
+  "version": "1.0.0",
+  "description": "Personal AI tools for Claude Code — starting with show-me-the-harness, an available capabilities inventory for the current session.",
+  "author": {
+    "name": "rocky"
+  },
+  "license": "MIT",
+  "keywords": [
+    "inventory",
+    "tools",
+    "harness",
+    "capabilities",
+    "utilities"
+  ]
+}
