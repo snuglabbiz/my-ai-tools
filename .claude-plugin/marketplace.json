@@ -1,14 +1,13 @@
 {
   "name": "rocky-personal",
-  "description": "Rocky's personal Claude Code plugins",
   "owner": {
     "name": "rocky"
   },
   "plugins": [
     {
-      "name": "my-ai-tools",
-      "description": "Personal AI tools — show-me-the-harness capability inventory and more",
-      "source": ".",
+      "name": "show-me-the-harness",
+      "description": "Available capabilities inventory for Claude Code — enumerate all built-in tools, skills, commands, subagents, and MCP servers in the current session.",
+      "source": "./plugins/show-me-the-harness",
       "category": "utilities",
       "tags": [
         "inventory",
