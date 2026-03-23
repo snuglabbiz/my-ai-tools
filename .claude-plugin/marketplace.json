@@ -5,9 +5,25 @@
   },
   "plugins": [
     {
-      "name": "show-me-the-harness",
+      "name": "council-review",
+      "description": "Multi-model review loop — gemini + codex critique Claude's spec/plan/code in parallel, with approval gate and revision loop until LGTM.",
+      "source": "./plugins/council-review",
+      "category": "review",
+      "tags": [
+        "review",
+        "validation",
+        "multi-model",
+        "gemini",
+        "codex",
+        "spec",
+        "plan",
+        "code"
+      ]
+    },
+    {
+      "name": "harness",
       "description": "Available capabilities inventory for Claude Code — enumerate all built-in tools, skills, commands, subagents, and MCP servers in the current session.",
-      "source": "./plugins/show-me-the-harness",
+      "source": "./plugins/harness",
       "category": "utilities",
       "tags": [
         "inventory",

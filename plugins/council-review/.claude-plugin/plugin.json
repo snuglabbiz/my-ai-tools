@@ -1,0 +1,8 @@
+{
+  "name": "council-review",
+  "version": "0.1.0",
+  "description": "Claude가 생성한 스펙/계획/코드를 gemini + codex가 병렬로 비평하고, 사용자 승인 게이트 후 Claude가 수정하는 반복 검증 루프",
+  "author": {
+    "name": "rocky"
+  }
+}

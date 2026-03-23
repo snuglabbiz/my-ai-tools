@@ -1,6 +1,6 @@
 {
-  "name": "show-me-the-harness",
-  "version": "1.0.0",
+  "name": "harness",
+  "version": "1.0.5",
   "description": "Available capabilities inventory for Claude Code — enumerate all built-in tools, skills, commands, subagents, and MCP servers in the current session.",
   "author": {
     "name": "rocky"

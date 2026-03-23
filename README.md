@@ -1,44 +1,37 @@
 # my-ai-tools
 
-Rocky's personal Claude Code plugin — available capabilities inventory and utilities.
+Rocky의 개인 Claude Code 플러그인 마켓플레이스 — 여러 플러그인을 관리하는 모노레포.
 
-## Skills
+## 플러그인 목록
 
-### `show-me-the-harness`
+| 플러그인 | 버전 | 설명 |
+|---|---|---|
+| `harness` | 1.0.5 | 현재 세션에서 사용 가능한 모든 도구/스킬/MCP 서버 목록 출력 |
+| `council-review` | 0.1.0 | Gemini + Codex 병렬 비평 루프 (사용자 승인 게이트 포함) |
 
-Produces a complete, session-accurate inventory of every callable capability in the current Claude Code environment.
-
-**Invoke**: say `"show me the harness"`, `"harness"`, `"available-tools"`, or `"what can you use"`
-
-Detects:
-- Built-in tools (confirmed at runtime)
-- Skills (plugin + user-defined + project)
-- Commands (plugin + legacy)
-- Subagents
-- MCP servers and plugin-backed tools
-- Configured hooks and permissions
-
-## Installation
+## 설치
 
 ```bash
-# 1. Register as local marketplace
+# 1. 로컬 마켓플레이스로 등록
 claude plugin marketplace add /Users/rocky/Documents/dev/resources/plugin/claude/my-ai-tools
 
-# 2. Install the plugin
-claude plugin install my-ai-tools@rocky-personal
+# 2. 플러그인 설치
+claude plugin install harness@rocky-personal
+claude plugin install council-review@rocky-personal
 ```
 
-## Structure
+## 구조
 
 ```
 my-ai-tools/
 ├── .claude-plugin/
-│   ├── plugin.json         ← plugin manifest
-│   └── marketplace.json    ← self-hosted local marketplace
-├── skills/
-│   └── show-me-the-harness/
-│       ├── SKILL.md
-│       ├── examples.md
-│       └── README.md
+│   └── marketplace.json        ← 로컬 마켓플레이스 레지스트리
+├── plugins/
+│   ├── harness/                ← 도구/스킬 목록 조회 플러그인
+│   │   ├── .claude-plugin/plugin.json
+│   │   └── skills/show-me-the-harness/
+│   └── council-review/         ← 멀티모델 코드 리뷰 플러그인
+│       ├── .claude-plugin/plugin.json
+│       └── skills/council-review/
 └── README.md
 ```
